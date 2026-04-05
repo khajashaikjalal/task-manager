@@ -1,0 +1,28 @@
+### 1. Get all tasks (Should be empty initially)
+GET http://localhost:8080/api/tasks
+
+### 2. Create a new task
+POST http://localhost:8080/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Learn API Testing",
+  "description": "Send a POST request to create a task",
+  "completed": false
+}
+
+### 3. Get all tasks again (Should show 1 task now)
+GET http://localhost:8080/api/tasks
+
+### 4. Update the newly created task (assuming its Database ID is 1)
+PUT http://localhost:8080/api/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Learn API Testing",
+  "description": "Send a POST request to create a task",
+  "completed": true
+}
+
+### 5. Delete the task
+DELETE http://localhost:8080/api/tasks/1
